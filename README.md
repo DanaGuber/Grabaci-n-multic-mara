@@ -6,12 +6,6 @@ Incluye un script auxiliar para detectar e identificar cada cámara antes de con
 
 ---
 
-## Preview
-
-![Vista previa 2×2 de las 3 cámaras](docs/images/demo_preview.jpg)
-
----
-
 ## Estructura
 
 ```text
